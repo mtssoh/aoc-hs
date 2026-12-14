@@ -1,0 +1,28 @@
+cabal-version:      3.12
+name:               aoc-hs
+version:            0.1.0.0
+author:             Matias Dominguez
+maintainer:         matias.dominguez@cosmesoft.com.py
+build-type:         Simple
+
+common warnings
+    ghc-options:      -Wall
+    default-language: GHC2024
+
+library
+    import:           warnings
+    build-depends:    base ^>=4.20.2.0
+                    , containers
+                    , text
+                    , vector
+    hs-source-dirs:   src
+    exposed-modules:  Y26.Day01
+                    , Y26.Day02
+                    , Y26.Day03
+
+executable aoc-hs
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.20.2.0
+                    , aoc-hs
+    hs-source-dirs:   app
