@@ -15,6 +15,7 @@ library
                     , containers
                     , text
                     , vector
+                    , array
     hs-source-dirs:   src
     exposed-modules:  Y26.Day01
                     , Y26.Day02
